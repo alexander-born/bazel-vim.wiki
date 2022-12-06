@@ -4,6 +4,12 @@ Welcome to the bazel-vim wiki!
 
 See: https://github.com/alexander-born/.cfg/tree/master/nvim/.config/nvim
 
+lua/plugins.lua
+```lua
+use {'alexander-born/bazel-vim', config = function() require'config.bazel'.setup() end, requires = {'nvim-treesitter/nvim-treesitter'} }
+
+```
+
 lua/mappings.lua
 ```lua
     -- bazel
